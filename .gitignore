@@ -1,0 +1,27 @@
+# Чувствительные данные
+credentials.json
+*.csv
+*.log
+
+# База данных (большая, не нужна в GitHub)
+chroma_db/
+
+# Временные файлы Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Старые ненужные файлы
+agent.py
+agent_chroma.py
+polling_bot.py
+polling_bot.log
+tg_ai_bot.py
+rag_chroma.py
+rag_index.py
+ngrok.exe
+docker
+python
+storage/
